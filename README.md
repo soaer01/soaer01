@@ -17,7 +17,7 @@ Select a card to open its code.
 <a href="https://github.com/soaer01/walmart-retail-data-pipeline"><img src="assets/cards/retail.svg" width="410" alt="Retail ETL Pipeline. Multi-format extracts, cleaned and reconciled."></a>
 </p>
 
-Two of them run in your browser: the [MedGraph app](https://medgraph-analytics-mqjjpkrx5owl6ajxd7pzvx.streamlit.app/) and the [airline dashboard](https://soaer01.github.io/airline-flight-analytics-warehouse/).
+Two of them open in your browser with nothing to install: the [MedGraph app](https://medgraph-analytics-v2.vercel.app/) and the [airline dashboard](https://soaer01.github.io/airline-flight-analytics-warehouse/).
 
 ## What I work with
 
