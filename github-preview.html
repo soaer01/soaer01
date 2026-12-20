@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width"><style>
+:root{--b:#fff;--f:#1f2328;--l:#d1d9e0;--a:#0969da}@media(prefers-color-scheme:dark){:root{--b:#0d1117;--f:#f0f6fc;--l:#3d444d;--a:#4493f8}}
+body{margin:0;background:var(--b);color:var(--f);font:16px/1.5 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+main{max-width:846px;margin:24px auto;padding:24px;border:1px solid var(--l);border-radius:6px}
+img{max-width:100%}a{color:var(--a)}h2{border-bottom:1px solid var(--l);padding-bottom:.3em}
+table{border-collapse:collapse}td,th{border:1px solid var(--l);padding:6px 13px}</style><main id="m"></main><script>
+(async()=>{let t=await(await fetch('README.md',{cache:'no-store'})).text();
+const inl=s=>s.replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\[([^\]]+)\]\(([^)]+)\)/g,'<a href="$2">$1</a>');
+m.innerHTML=t.split(/\n\n+/).map(b=>b.startsWith('## ')?`<h2>${b.slice(3)}</h2>`:b.startsWith('|')?'<table>'+b.trim().split('\n').slice(2).map(r=>'<tr>'+r.split('|').slice(1,-1).map(c=>`<td>${inl(c)}</td>`).join('')+'</tr>').join('')+'</table>':b.startsWith('<')?b:`<p>${inl(b)}</p>`).join('');document.title='ready'})()</script>
